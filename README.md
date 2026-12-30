@@ -23,4 +23,4 @@ https://qskill-todo-app-1.onrender.com
 ## GitHub Repository
 https://github.com/raginiyadav8108-stack/qskill-todo-app
 
-![To-Do App Screenshot](todo-preview.png.png
+![To-Do App Screenshot](todo-preview.png.png)
