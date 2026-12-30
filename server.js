@@ -8,6 +8,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.use(express.static(__dirname));
+
 const db = new DatabaseSync("tasks.db");
 
 db.exec(`
